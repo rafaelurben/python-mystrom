@@ -461,6 +461,7 @@ wheels = [
 
 [[package]]
 name = "pystrom"
+version = "2.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "requests" },
